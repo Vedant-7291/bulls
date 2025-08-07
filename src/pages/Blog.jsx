@@ -4,11 +4,11 @@ import blogb from "../assets/images/blogb.png";
 
 const BlogCard = ({ title }) => (
   <div className="rounded overflow-hidden shadow-lg bg-white transform transition duration-300 hover:scale-105 h-full flex flex-col">
-    <div className="relative flex-grow w-full aspect-[4/3] overflow-hidden">
-      <img 
-        src={people} 
-        alt={title} 
-        className="w-full h-full object-cover min-w-full min-h-full" 
+    <div className="relative flex-grow w-full aspect-[4/3] overflow-hidden h-full">
+      <img
+        src={people}
+        alt={title}
+        className="w-full h-full object-cover"
       />
       <div className="absolute bottom-0 w-full h-12 bg-gradient-to-t from-[#a33005] to-transparent" />
     </div>

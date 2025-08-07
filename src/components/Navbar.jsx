@@ -1,24 +1,23 @@
 import React from "react";
 import { NavLink } from "react-router-dom";
-import logo2 from "../assets/images/logo2.png";
+import logo4 from "../assets/images/logo4.png";
 import "@fortawesome/fontawesome-free/css/all.min.css";
 
 const Navbar = () => {
   return (
     <header className="bg-[#a33005] text-white shadow-md" style={{ minHeight: '100px' }}>
-      <nav className="max-w-7xl mx-auto w-full flex items-center justify-between px-4 h-full">
+      <nav className="max-w-7xl mx-[10px] w-full flex items-center justify-between px-4 h-full">
         
        
         <div className="flex items-center pr-8 relative" style={{ height: '100px' }}>
-          <img 
-            src={logo2} 
+          <img
+            src={logo4} 
             alt="Logo" 
             style={{ 
-              height: '80px',
+              height: '180px',
               width: 'auto',
-              maxWidth: 'none',
-              minWidth: '200px',
               objectFit: 'contain'
+              
             }}
           />
        
@@ -42,7 +41,7 @@ const Navbar = () => {
           ))}
 
           
-          <div className="absolute right-0 top-1/2 transform -translate-y-1/2 translate-x-1/2 rotate-[20deg] w-[3px] h-16 bg-white opacity-100" />
+          <div className="absolute -right-[45px] top-1/2 transform -translate-y-1/2 translate-x-1/2 rotate-[20deg] w-[3px] h-16 bg-white opacity-100" />
         </div>
 
       
